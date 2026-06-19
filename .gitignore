@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.claude/
+slides/
+newpicture/
+*.pptx
+*.pdf
+loss curves.zip
